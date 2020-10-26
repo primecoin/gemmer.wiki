@@ -9,11 +9,15 @@ Type the coin's name in lower case into the amount input box. This is the develo
 
 **What's gem?**
 
-Gem is another name for primecoin in gemmer. The gems amount shown on transaction display are actual primecoins, charged on behalf of each listed coin's developer team. The gem transactions can be seen at the primecoin screen, as primecoin transactions.
+Gem is another name for primecoin in gemmer. The gems amount deducted on transaction display are actual primecoins, charged on behalf of each listed coin's developer team. The gem transactions can be seen at the primecoin screen, as primecoin transactions.
 
 **Why am I charged gems for sending transactions?**
 
-The gems are charged on behalf of each listed coin's development team and facilitate the coin teams to provide better wallet service as well as cover cost in development.
+The gems are charged on behalf of each listed coin's development team and facilitate the coin teams to provide better wallet service as well as cover cost of development.
+
+**Why are gems charged on some transactions but not others?**
+
+Gems are charged as a luck draw based on an average gem fee specified by listed coin's development team. It's done in this fashion to reduce overall cost of gem transactions on users and developers.
 
 **Where to find help?**
 
