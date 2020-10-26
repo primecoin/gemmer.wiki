@@ -9,7 +9,7 @@ Type the coin's name in lower case into the amount input box. This is the develo
 
 **What's gem?**
 
-Gem is another name for primecoin in gemmer. The gems amount shown on transaction display are actual primecoins, charged on behalf of each listing coin's developers to improve their service to the crypto community.
+Gem is another name for primecoin in gemmer. The gems amount shown on transaction display are actual primecoins, charged on behalf of each listed coin's developer team. The gem transactions can be seen at the primecoin screen, as primecoin transactions.
 
 **Why am I charged gems for sending transactions?**
 
