@@ -5,7 +5,7 @@ Minimalist multi-wallet by Primecoin Project and Crane Square
 
 **How to switch to another coin?**
 
-Hold the coin button for 3 seconds to bring out the coin selection menu.
+Hold the coin button for longer than 3 seconds until the coin selection menu shows.
 
 Alternatively, type the coin's name in lower case into the amount input box. This is the developer method that also allows for switching to testnet coins.
 
