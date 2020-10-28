@@ -5,7 +5,9 @@ Minimalist multi-wallet by Primecoin Project and Crane Square
 
 **How to switch to another coin?**
 
-Type the coin's name in lower case into the amount input box. This is the developer way that will be kept in future releases. In fact, this will be the only way to switch to testnet coins in the future.
+Hold the coin button for 3 seconds to bring out the coin selection menu.
+
+Alternatively, type the coin's name in lower case into the amount input box. This is the developer method that also allows for switching to testnet coins.
 
 **What's gem?**
 
@@ -24,20 +26,23 @@ Gems are charged as a luck draw based on an average gem fee specified by listed 
 Join us for community discussion and technical support at channel gemmer of the Primecoin discord:
 https://discord.gg/g9mctgx
 
-### 0.1.0 Developer Preview
+### 0.1.2 Developer Preview
 
 For developer preview and testing only.
 
-Implemented major features in 0.1.0:
+For developer preview and testing only.
+
+Implemented major features in 0.1.2:
 
 * One key per coin multi-wallet implementation
 * Simple ledger supporting transaction history display
-* Minimalist UI for basic wallet operations
-* Developer fee system
+* Minimalist UI for basic wallet operations: deposit, refresh, send, switch
+* Information for the most recent 3 transactions included
 * Coin specification system for multi-wallet support
+* Developer fee or gem system
+* Gem draw, waiver and reduction on send-all's
 
-Minor features yet to be implemented for 0.1:
+Listed coins:
 
-* Coin switching via touch GUI
-* Copy on screen addresses
-* Send-all waiver of developer fee
+* Peercoin
+* Lynx
