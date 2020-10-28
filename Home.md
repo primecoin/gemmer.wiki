@@ -46,3 +46,11 @@ Listed coins:
 
 * Peercoin
 * Lynx
+
+### Tentative Roadmap for Gemmer
+
+* Q4 2020 - backup privkey, backup mnemonic
+* Q1 2021 - sweep privkey
+* Q2 2021 - camera scan of QR code
+* Q3 2021 - multiple address support up to 7 addresses per coin
+* Q4 2021 - high security cold wallet with up to 7 cold addresses per coin
