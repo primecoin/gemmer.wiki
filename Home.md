@@ -49,8 +49,9 @@ Listed coins:
 
 ### Tentative Roadmap for Gemmer
 
-* Q4 2020 - backup privkey, backup mnemonic
-* Q1 2021 - sweep privkey
-* Q2 2021 - camera scan of QR code
+* Q4 2020 - camera scan of QR code
+* Q1 2021 - backup privkey, backup mnemonic
+* Q2 2021 - sweep privkey
 * Q3 2021 - multiple address support up to 5 addresses per coin
 * Q4 2021 - high security cold wallet with up to 5 cold addresses per coin
+
