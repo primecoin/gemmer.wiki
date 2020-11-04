@@ -55,3 +55,13 @@ Listed coins:
 * Q3 2021 - multiple address support up to 5 addresses per coin
 * Q4 2021 - high security cold wallet with up to 5 cold addresses per coin
 
+### Supported Android Phones
+
+* Only **64-bit** phones are supported by Gemmer.
+* Some phones have 64-bit hardware but for various reasons were shipped with 32-bit Android OS by manufactures. These phones are not truly 64-bit and are thus NOT supported.
+
+A partial list of **unsupported** phones with 64-bit processors but 32-bit Android OS:
+* 2019 - BLU View 1, Huawei Y5, LG K20, Moto E6, G7 Play, Samsung A10, A10e, Xiaomi Redmi 7a, Redmi 8a
+* 2018 - Alcatel Raven LTE, TCL A1, TCL LX, LG Aristo 2 Plus, K11+, K30, Phoenix 4, Q7+, Rebel 4, Stylo 4, Moto E5, E5 Play, E5 Plus, G6, G6 Play, Samsung A6, A6+, J2, J3 Orbit, J4, J4 Core, J4 SM-J400M, J6, J7 Crown, J7 Prime 2, J7 Star, J8, Xiaomi Redmi 6, Redmi 6a, Redmi S2
+* 2017 - LG Q6, Moto E4, E4 Plus, G5, G5 Plus, G5s Plus, Z2 Play, Samsung A3, J3, J3 Luna Pro, J3 Pro, J7, J7 Nxt SM-J701F, J7 Prime SM-J727T, XCover 4
+* 2016 - Alcatel Pop 4+, BLU R1 HD, Fairphone 2, Lenovo K6, K6 Note, K6 Power, LG K8, X Power, Moto G4, G4 Play, G4 Plus, Z Play, Samsung A3, A5, J3 V, J5, J7 Prime, J710, Sony Xperia E5, Xiaomi Redmi 4a
