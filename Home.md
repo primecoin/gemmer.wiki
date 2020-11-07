@@ -26,26 +26,24 @@ Gems are charged as a luck draw based on an average gem fee specified by listed 
 Join us for community discussion and technical support at channel gemmer of the Primecoin discord:
 https://discord.gg/g9mctgx
 
-### 0.1.2 Developer Preview
+### 0.2.3 Developer Preview
 
 For developer preview and testing only.
 
-For developer preview and testing only.
+Implemented major features in 0.2:
 
-Implemented major features in 0.1.2:
+* QRcode scan of recipient address via Android camera
+* Multi server load balancing and failover for ElectrumX
+* Auto refresh after send
+* Improve system button behavior and feedback
 
-* One key per coin multi-wallet implementation
-* Simple ledger supporting transaction history display
-* Minimalist UI for basic wallet operations: deposit, refresh, send, switch
-* Information for the most recent 3 transactions included
-* Coin specification system for multi-wallet support
-* Developer fee or gem system
-* Gem draw, waiver and reduction on send-all's
+Listed/Supported coins:
 
-Listed coins:
-
+* Primecoin
 * Peercoin
 * Lynx
+* Terracoin
+* Bitcoin
 
 ### Tentative Roadmap for Gemmer
 
