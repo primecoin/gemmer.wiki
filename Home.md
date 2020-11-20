@@ -26,9 +26,17 @@ Gems are charged as a luck draw based on an average gem fee specified by listed 
 Join us for community discussion and technical support at channel gemmer of the Primecoin discord:
 https://discord.gg/g9mctgx
 
-### 0.2.3 Developer Preview
+### 0.2.11 Developer Release
 
 For developer preview and testing only.
+
+Please note: 0.2.3 and earlier versions of gemmer are no longer supported.
+If you have tested 0.2.3 and earlier versions of gemmer, these older
+versions will not be updated any more and will not be overwritten by newer
+releases of gemmer. Please transfer all coins out of older gemmer wallet.
+Remember you must NOT uninstall the older versions of gemmer before coins
+have been transferred out of the wallet. Uninstallation of app irreversibly
+destroys the wallet and keys stored with the app.
 
 Implemented major features in 0.2:
 
@@ -36,6 +44,8 @@ Implemented major features in 0.2:
 * Multi server load balancing and failover for ElectrumX
 * Auto refresh after send
 * Improve system button behavior and feedback
+* Send fiat equivalent estimated amount calculated via coingecko
+* Experimental CJK language support for user input box
 
 Listed/Supported coins:
 
@@ -44,10 +54,13 @@ Listed/Supported coins:
 * Lynx
 * Terracoin
 * Bitcoin
+* Digitalcoin
+* Unobtanium
+* Novacoin
 
 ### Tentative Roadmap for Gemmer
 
-* Q4 2020 - camera scan of QR code
+* Q4 2020 - v systems support
 * Q1 2021 - backup privkey, backup mnemonic
 * Q2 2021 - sweep privkey
 * Q3 2021 - multiple address support up to 5 addresses per coin
