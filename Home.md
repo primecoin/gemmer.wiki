@@ -26,7 +26,7 @@ Gems are charged as a luck draw based on an average gem fee specified by listed 
 Join us for community discussion and technical support at channel gemmer of the Primecoin discord:
 https://discord.gg/g9mctgx
 
-### 0.2.11 Developer Release
+### 0.2.12 Developer Release
 
 For developer preview and testing only.
 
@@ -45,7 +45,9 @@ Implemented major features in 0.2:
 * Auto refresh after send
 * Improve system button behavior and feedback
 * Send fiat equivalent estimated amount calculated via coingecko
+* 20+ major fiat currencies supported
 * Experimental CJK language support for user input box
+* Experimental V Systems support
 
 Listed/Supported coins:
 
@@ -60,11 +62,10 @@ Listed/Supported coins:
 
 ### Tentative Roadmap for Gemmer
 
-* Q4 2020 - 0.2: qr scan, v systems support
-* Q1 2021 - 0.3: backup privkey, backup mnemonic
-* Q2 2021 - 0.4: sweep privkey
-* Q3 2021 - 0.5: multiple address support up to 5 addresses per coin
-* Q4 2021 - 0.6: high security cold wallet with up to 5 cold addresses per coin
+* Q4 2020 - 0.2: qr scan, v systems support, backup privkey, backup mnemonic
+* Q1 2021 - 0.3: sweep privkey
+* Q2 2021 - 0.4: multiple address support up to 5 addresses per coin
+* Q4 2021 - 0.5: high security cold wallet with up to 5 cold addresses per coin
 
 ### Supported Android Phones
 
