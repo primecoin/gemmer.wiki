@@ -60,11 +60,11 @@ Listed/Supported coins:
 
 ### Tentative Roadmap for Gemmer
 
-* Q4 2020 - v systems support
-* Q1 2021 - backup privkey, backup mnemonic
-* Q2 2021 - sweep privkey
-* Q3 2021 - multiple address support up to 5 addresses per coin
-* Q4 2021 - high security cold wallet with up to 5 cold addresses per coin
+* Q4 2020 - 0.2: qr scan, v systems support
+* Q1 2021 - 0.3: backup privkey, backup mnemonic
+* Q2 2021 - 0.4: sweep privkey
+* Q3 2021 - 0.5: multiple address support up to 5 addresses per coin
+* Q4 2021 - 0.6: high security cold wallet with up to 5 cold addresses per coin
 
 ### Supported Android Phones
 
