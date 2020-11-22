@@ -21,11 +21,11 @@ The gems are charged on behalf of each listed coin's development team and facili
 
 Gems are charged as a luck draw based on an average gem fee specified by listed coin's development team. It's done in this fashion to reduce overall cost of gem transactions on users and developers.
 
-**I deleted gemmer app for updates, can I get my coins back**
+**I deleted gemmer app for update, can I get my coins back**
 
-Never uninstall/delete gemmer app unless you are 100% sure the wallet is emptied and you don't want to preserve the keys. Android deletes/destroys wallet data on uninstallation/delete of app. Please keep in mind that gemmer wallet keys live in your smartphone only.
+Never uninstall/delete gemmer app unless you are 100% sure the wallet is emptied and you don't want to preserve the keys. Android deletes/destroys wallet data on uninstallation or deletion of app. Please keep in mind that gemmer wallet keys live in your smartphone only.
 
-To install an update to gemmer, you should never uninstall/delete existing gemmer app by yourself. Android will ask you to confirm the update to existing gemmer app.
+To install an update to gemmer, you should NEVER uninstall or delete existing gemmer app by yourself. Android will ask you to confirm the update to existing gemmer app.
 
 **Where to find help?**
 
