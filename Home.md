@@ -24,7 +24,7 @@ Gems are charged as a luck draw based on an average gem fee specified by listed 
 **Where to find help?**
 
 Join us for community discussion and technical support at channel gemmer of the Primecoin discord:
-https://discord.gg/g9mctgx
+https://discord.gg/Q8Q7edcy6x
 
 ### 0.2.12 Developer Release
 
