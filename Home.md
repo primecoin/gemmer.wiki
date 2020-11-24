@@ -31,6 +31,12 @@ To install an update to gemmer, you should NEVER uninstall or delete existing ge
 
 Vibration is a feedback from gemmer to indicate that it has successfully contacted server for refresh or send.
 
+**Got the prompt to deposit primecoins for send fee, but I don't have any and need to send my coins right now?**
+
+You can always send the entire balance in a hurry. Sending entire balance is waived of gem fee.
+
+On the other hand, if you are short of gems, feel free to ask some in the gemmer channel of Primecoin Discord.
+
 **Where to find help?**
 
 Join us for community discussion and technical support at channel gemmer of the Primecoin discord:
