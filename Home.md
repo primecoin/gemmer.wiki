@@ -29,7 +29,7 @@ To install an update to gemmer, you should NEVER uninstall or delete existing ge
 
 **Why does gemmer vibrate?**
 
-Vibration is a feedback from gemmer to indicate that it has successfully contacted server for balance refresh or send.
+Vibration is a feedback from gemmer to indicate that it has successfully contacted server for refresh or send.
 
 **Where to find help?**
 
