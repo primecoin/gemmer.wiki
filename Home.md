@@ -9,7 +9,7 @@ Hold the coin button for longer than one second until the coin selection menu sh
 
 Alternatively, type the coin's name in lower case into the amount input box.
 
-**How to back up private key**
+**How to back up private key?**
 
 Starting 0.2.18, private key export feature is now available. The key button can be accessed via the QRcode full screen view. Double tap on address QRcode to enter the full screen QRcode view. Tap on the key button to enter private key export view. Then take a picture of the screen with another (preferably cold) smartphone or camera.
 
