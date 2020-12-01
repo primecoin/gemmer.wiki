@@ -48,30 +48,9 @@ On the other hand, if you are short of gems, feel free to ask some in the gemmer
 Join us for community discussion and technical support at channel gemmer of the Primecoin discord:
 https://discord.gg/Q8Q7edcy6x
 
-### 0.2.12 Developer Release
+### Listed/Supported coins:
 
-For developer preview and testing only.
-
-Please note: 0.2.3 and earlier versions of gemmer are no longer supported.
-If you have tested 0.2.3 and earlier versions of gemmer, these older
-versions will not be updated any more and will not be overwritten by newer
-releases of gemmer. Please transfer all coins out of older gemmer wallet.
-Remember you must NOT uninstall the older versions of gemmer before coins
-have been transferred out of the wallet. Uninstallation of app irreversibly
-destroys the wallet and keys stored with the app.
-
-Implemented major features in 0.2:
-
-* QRcode scan of recipient address via Android camera
-* Multi server load balancing and failover for ElectrumX
-* Auto refresh after send
-* Improve system button behavior and feedback
-* Send fiat equivalent estimated amount calculated via coingecko
-* 20+ major fiat currencies supported
-* Experimental CJK language support for user input box
-* Experimental V Systems support
-
-Listed/Supported coins:
+As of release 0.2.18:
 
 * Primecoin
 * Peercoin
@@ -81,6 +60,10 @@ Listed/Supported coins:
 * Digitalcoin
 * Unobtanium
 * Novacoin
+* Vanillacash
+* Zetacoin
+* Unitus
+* Auroracoin
 
 ### Tentative Roadmap for Gemmer
 
