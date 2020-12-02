@@ -100,16 +100,16 @@ The following is an example coin specification format for listing:
 BRAND: "primecoin"
 SYMBOL: "XPM"
 P2PKH_VERSION: 0x17          # p2pkh address version
-WIF_VERSION: 0x97              # wif private key version
-DECIMAL_SCALE: 8               # defines the smallest coin unit satoshi
-DUST: 25000000                   # minimum txout value in satoshi
-BYTE_FEE: 100000                 # transaction fee per byte in satoshi
-KILO_FEE: 0                              # if using older kilo byte transaction fee policy
+WIF_VERSION: 0x97            # wif private key version
+DECIMAL_SCALE: 8             # defines the smallest coin unit satoshi
+DUST: 25000000               # minimum txout value in satoshi
+BYTE_FEE: 100000             # transaction fee per byte in satoshi
+KILO_FEE: 0                  # if using older kilo byte transaction fee policy
 ELECTRUMX: ["electrumx.primecoin.org"]    # servers
 
-AVERAGE_DEV_FEE: 1.0       # average send fee charged by coin dev, in primecoin
-LUMPSUM_DEV_FEE: 7.0    # pick a favorite number between 5~9
-ADDRESS_DEV_FEE: ["A..."]     # dev fee addresses (primecoin address only)
+AVERAGE_DEV_FEE: 1.0         # average send fee charged by coin dev, in primecoin
+LUMPSUM_DEV_FEE: 7.0         # pick a favorite number between 5~9
+ADDRESS_DEV_FEE: ["A..."]    # dev fee addresses (primecoin address only)
 
-DISCORD_INVITATION: "..." # permanent discord invitation by coin community leader
+DISCORD_INVITATION: "..."    # permanent discord invitation by coin community leader
 ```
