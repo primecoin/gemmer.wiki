@@ -85,9 +85,11 @@ A partial list of **unsupported** phones with 64-bit processors but 32-bit Andro
 
 ### Listing on Gemmer
 
-Listing on Gemmer is FREE for all crypto projects. Requirements for listing:
+Listing on Gemmer is FREE for all crypto projects. The goal of Project Gemmer is to help out startup crypto projects.
 
-* Project must be able to maintain its own reasonably reliable ElectrumX service (for bitcoin-derived systems) or equivalent service for other systems. The multi-coin ElectrumX repo is currently at:
+Requirements for listing:
+
+* Project must be able to maintain its own reasonably reliable ElectrumX service for bitcoin-derived architecture or equivalent services for other architectures. The multi-coin ElectrumX repo is currently at:
 https://github.com/spesmilo/electrumx
 
 * For listing please provide one or multiple Primecoin addresses for the coin's team to receive fees in primecoins. Also specify an average send fee the team will charge on the listing coin's users. For reference, Primecoin team currently charges 1 primecoin per Primecoin sendout on average in Gemmer. The send fee is not charged for each send transaction, instead it is charged in a lumpsum amount.
