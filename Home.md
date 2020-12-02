@@ -85,7 +85,7 @@ A partial list of **unsupported** phones with 64-bit processors but 32-bit Andro
 
 ### Listing on Gemmer
 
-Listing on Gemmer is free for all crypto projects. Requirements for listing:
+Listing on Gemmer is FREE for all crypto projects. Requirements for listing:
 
 * Project must be able to maintain its own reasonably reliable ElectrumX service (for bitcoin-derived systems) or equivalent service for other systems. The multi-coin ElectrumX repo is currently at:
 https://github.com/spesmilo/electrumx
