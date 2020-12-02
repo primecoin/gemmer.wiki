@@ -113,5 +113,5 @@ AVERAGE_DEV_FEE: 1.0         # average send fee charged by coin dev, in primecoi
 LUMPSUM_DEV_FEE: 7.0         # pick a favorite number between 5~9
 ADDRESS_DEV_FEE: ["A..."]    # dev fee addresses (primecoin address only)
 
-DISCORD_INVITATION: "..."    # permanent discord invitation by coin community leader
+DISCORD_INVITATION: "..."    # permanent invitation by coin community leader
 ```
