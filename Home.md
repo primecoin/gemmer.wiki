@@ -96,7 +96,7 @@ https://github.com/spesmilo/electrumx
 
 * Gemmer also needs a permanent discord invitation from the listing coin's community leader.
 
-The following is an example coin specification format for listing:
+The following is a sample coin specification format for listing:
 
 ```
 BRAND: "primecoin"
