@@ -89,7 +89,7 @@ Listing on Gemmer is FREE for all crypto projects. The goal of Project Gemmer is
 
 Requirements for listing:
 
-* Project must be able to maintain its own reasonably reliable ElectrumX service for bitcoin-derived architecture or equivalent services for other architectures. The multi-coin ElectrumX repo is currently at:
+* Project must be able to maintain its own reasonably reliable ElectrumX service for bitcoin-derived architecture or equivalent services for other architectures if applicable. The multi-coin ElectrumX repo is currently at:
 https://github.com/spesmilo/electrumx
 
 * For listing please provide one or multiple Primecoin addresses for the coin's team to receive fees in primecoins. Also specify an average send fee the team will charge on the listing coin's users. For reference, Primecoin team currently charges 1 primecoin per Primecoin sendout on average in Gemmer. The send fee is not charged for each send transaction, instead it is charged in a lumpsum amount.
