@@ -3,6 +3,16 @@ Test reports on Gemmer's key export to other wallets.
 ```
 Date: 2020-DEC-03
 Reported by: sunnyking
+Coin: v systems testnet
+Wallet: test.v.systems official web wallet
+Wallet type: singlecoin
+Wallet platform: web browser
+Import status: success (0.2.21+ only)
+```
+
+```
+Date: 2020-DEC-03
+Reported by: sunnyking
 Coin: primecoin testnet
 Wallet: primer
 Wallet type: singlecoin
