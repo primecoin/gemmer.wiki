@@ -36,7 +36,7 @@ Reported by: sunnyking
 Coin: v systems testnet
 Wallet: test.v.systems official web wallet
 Wallet type: singlecoin
-Wallet platform: web browser
+Wallet platform: browser/chrome
 Import status: success (Gemmer 0.2.21+ only, earlier version incompatible)
 ```
 
