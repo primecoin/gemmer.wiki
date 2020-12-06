@@ -2,6 +2,16 @@ Test reports on Gemmer's key export to other wallets.
 
 ```
 Date: 2020-DEC-03
+Reported by: mikael.hannes|aur|
+Coin: auroracoin
+Wallet: auroracoin core
+Wallet type: singlecoin
+Wallet platform: linux/windows/macosx
+Import status: success
+```
+
+```
+Date: 2020-DEC-03
 Reported by: sunnyking
 Coin: v systems testnet
 Wallet: test.v.systems official web wallet
