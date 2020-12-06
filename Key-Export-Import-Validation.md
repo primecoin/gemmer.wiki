@@ -1,6 +1,16 @@
 Test reports on Gemmer's key export to other wallets.
 
 ```
+Date: 2020-DEC-04
+Reported by: CryptoStan
+Coin: zetacoin
+Wallet: zetacoin core v0.13.2.1
+Wallet type: singlecoin
+Wallet platform: linux [compile]/windows [installer]/macosx [installer]
+Import status: success
+```
+
+```
 Date: 2020-DEC-03
 Reported by: mikael.hannes|aur|
 Coin: auroracoin
@@ -17,7 +27,7 @@ Coin: v systems testnet
 Wallet: test.v.systems official web wallet
 Wallet type: singlecoin
 Wallet platform: web browser
-Import status: success (0.2.21+ only)
+Import status: success (Gemmer 0.2.21+ only)
 ```
 
 ```
