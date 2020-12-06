@@ -1,9 +1,18 @@
 Test reports on Gemmer's key export to other wallets.
 
+```
+Date: 2020-DEC-01
+Reported by: FallingKnife
+Coin: unobtanium
+Wallet : Unobtanium-qt
+Wallet type: singlecoin
+Wallet platform: windows
+Import status: success
+```
 
 ```
-2020-DEC-01
-By: sunnyking
+Date: 2020-DEC-01
+Reported by: sunnyking
 Coin: primecoin
 Wallet: primer
 Wallet type: singlecoin
@@ -13,7 +22,7 @@ Import status: success (must choose 'compressed' key type in primer)
 
 ```
 Date: 2020-DEC-01
-By: sunnyking
+Reported by: sunnyking
 Coin: primecoin
 Wallet: primecoin core
 Wallet type: singlecoin
