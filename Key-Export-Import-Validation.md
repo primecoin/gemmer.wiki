@@ -1,6 +1,16 @@
 Test reports on Gemmer's key export to other wallets.
 
 ```
+Date: 2020-DEC-05
+Reported by: CryptoStan
+Coin: vanillacash
+Wallet: windows / mac
+Wallet type: singlecoin
+Wallet platform: linux / windows / macosx
+Import status: success [able to importprivkey - address shows in directory]
+```
+
+```
 Date: 2020-DEC-04
 Reported by: CryptoStan
 Coin: zetacoin
