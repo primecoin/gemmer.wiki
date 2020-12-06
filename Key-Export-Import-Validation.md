@@ -1,6 +1,26 @@
 Test reports on Gemmer's key export to other wallets.
 
 ```
+Date: 2020-DEC-03
+Reported by: sunnyking
+Coin: primecoin testnet
+Wallet: primer
+Wallet type: singlecoin
+Wallet platform: android
+Import status: success
+```
+
+```
+Date: 2020-DEC-03
+Reported by: sunnyking
+Coin: primecoin testnet
+Wallet: primecoin core
+Wallet type: singlecoin
+Wallet platform: linux
+Import status: success
+```
+
+```
 Date: 2020-DEC-01
 Reported by: FallingKnife
 Coin: unobtanium
