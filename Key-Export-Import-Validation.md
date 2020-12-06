@@ -17,7 +17,7 @@ Coin: primecoin testnet
 Wallet: primer
 Wallet type: singlecoin
 Wallet platform: android
-Import status: success
+Import status: success (must choose 'compressed' key type in primer)
 ```
 
 ```
