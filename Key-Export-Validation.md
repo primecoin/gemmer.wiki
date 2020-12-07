@@ -1,6 +1,56 @@
 Test reports on Gemmer's key export to other wallets.
 
 ```
+Date: 2020-DEC-07
+Reported by: Sheldon
+Coin: v systems testnet
+Wallet: v web wallet
+Wallet type: singlecoin
+Wallet platform: web browser
+Import status: success (0.2.21+ only)
+```
+
+```
+Date: 2020-DEC-07
+Reported by: Sheldon
+Coin: v systems testnet
+Wallet: walk hot wallet
+Wallet type: singlecoin
+Wallet platform: android
+Import status: success (0.2.21+ only)
+```
+
+```
+Date: 2020-DEC-07
+Reported by: Sheldon
+Coin: v systems testnet
+Wallet: walk cold wallet
+Wallet type: singlecoin
+Wallet platform: android
+Import status: success (0.2.21+ only)
+```
+
+```
+Date: 2020-DEC-07
+Reported by: Sheldon
+Coin: v systems testnet
+Wallet: v cold wallet
+Wallet type: singlecoin
+Wallet platform: android
+Import status: success (0.2.21+ only)
+```
+
+```
+Date: 2020-DEC-07
+Reported by: Sheldon
+Coin: v systems testnet
+Wallet: v browser extension wallet
+Wallet type: singlecoin
+Wallet platform: Chrome / Firefox / Opera extension (only tested in Chrome)
+Import status: success (0.2.21+ only)
+```
+
+```
 Date: 2020-DEC-05
 Reported by: CryptoStan
 Coin: vanillacash
