@@ -7,7 +7,7 @@ Coin: peercoin testnet
 Wallet: peercoin core (v0.10.0ppc.rc2 Scarab)
 Wallet type: singlecoin
 Wallet platform: windows
-Import private key status: FAILED
+Import private key status: success
 ```
 
 ```
