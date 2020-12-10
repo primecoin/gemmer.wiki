@@ -1,6 +1,26 @@
 Test reports on Gemmer's key export to other wallets.
 
 ```
+Date: 2020-DEC-10
+Reported by: Irritant
+Coin: peercoin testnet
+Wallet: peercoin core (v0.10.0ppc.rc2 Scarab)
+Wallet type: singlecoin
+Wallet platform: windows
+Import private key status: FAILED
+```
+
+```
+Date: 2020-DEC-10
+Reported by: Irritant
+Coin: peercoin
+Wallet: peercoin core (v0.10.0ppc.rc2 Scarab)
+Wallet type: singlecoin
+Wallet platform: windows
+Import private key status: success
+```
+
+```
 Date: 2020-DEC-07
 Reported by: Sheldon
 Coin: v systems testnet
