@@ -1,4 +1,4 @@
-Date: 2020-DEC-12
+`Date: 2020-DEC-12`
 Reported by: aardvark
 Coin: primecoin testnet
 Wallet: primecoin Core version v0.1.3xpm-3-g5ca523316-dirty
