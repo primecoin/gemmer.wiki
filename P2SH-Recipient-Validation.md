@@ -36,4 +36,4 @@ Daemon instructions (example peercoin):
 ```
 peercoin-cli addmultisigaddress 2 "[\"PeercoinP2pkhAddress1\",\"PeercoinP2pkhAddress2\"]"
 ```
-Using two addresses from the same daemon wallet would allow the multisig coins to be spent from the daemon wallet. Test is first send from Gemmer to the multisig address, then send the received coin from the daemon wallet back to Gemmer.
+Using two addresses from the same daemon wallet for `PeercoinP2pkhAddress1` and `PeercoinP2pkhAddress2` would allow the multisig coins to be spent from the daemon wallet. Test is first send from Gemmer to the multisig address, then send the received coin from the daemon wallet back to Gemmer.
