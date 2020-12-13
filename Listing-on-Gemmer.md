@@ -53,5 +53,5 @@ unitus              29 Nov 2020         Unitus
 auroracoin          01 Dec 2020         Auroracoin
 denarius            02 Dec 2020         Denarius
 v systems           09 Dec 2020         V Systems 
-artbyte             12 Dec 2020         Artbyte (aka Applebyte)
+artbyte             12 Dec 2020         Artbyte
 ```
