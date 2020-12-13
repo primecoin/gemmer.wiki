@@ -2,6 +2,16 @@ Test: Sending to P2SH address from Gemmer and receiving from another wallet and 
 
 ```
 Date: 2020-DEC-13
+Reported by: aardvark
+Coin: primecoin mainnet
+Wallet: primecoin Core version v0.1.3xpm-5-g713ef1819
+Wallet type: singlecoin
+Wallet platform: Ubuntu 18.04.1
+P2SH recipient address status: success
+```
+
+```
+Date: 2020-DEC-13
 Reported by: sunnyking
 Coin: bitcoin
 Wallet: Coinomi v1.20.0
