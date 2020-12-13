@@ -48,22 +48,7 @@ On the other hand, if you are short of gems, feel free to ask some in the gemmer
 Join us for community discussion and technical support at channel gemmer of the Primecoin discord:
 https://discord.gg/Q8Q7edcy6x
 
-### Listed/Supported coins:
-
-As of release 0.2.18:
-
-* Primecoin
-* Peercoin
-* Lynx
-* Terracoin
-* Bitcoin
-* Digitalcoin
-* Unobtanium
-* Novacoin
-* Vanillacash
-* Zetacoin
-* Unitus
-* Auroracoin
+### [Listed/Supported Coins](https://github.com/primecoin/gemmer/wiki/Supported-Coins)
 
 ### Tentative Roadmap for Gemmer
 
