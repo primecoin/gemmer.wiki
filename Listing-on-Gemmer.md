@@ -1,4 +1,4 @@
-### Listing on Gemmer
+### How to List on Gemmer
 
 Listing on Gemmer is _FREE_ for all crypto projects. The goal of Project Gemmer is to help out startup crypto projects.
 
