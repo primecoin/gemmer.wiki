@@ -29,3 +29,11 @@ Wallet type: singlecoin
 Wallet platform: windows
 P2SH recipient address status: success
 ```
+
+### How to perform P2SH recipient test
+
+Daemon instructions (example peercoin):
+```
+peercoin-cli addmultisigaddress 2 "[\"PeercoinP2pkhAddress1\",\"PeercoinP2pkhAddress2\"]"
+```
+Using two addresses from the same daemon wallet would allow the coins to be spent from the daemon wallet. Test is first send from Gemmer to the multisig address, then send the received coin from the daemon wallet back to Gemmer.
