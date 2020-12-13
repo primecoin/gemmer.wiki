@@ -17,6 +17,7 @@ The following is a sample coin specification format for listing:
 BRAND: "primecoin"
 SYMBOL: "XPM"
 P2PKH_VERSION: 0x17          # p2pkh address version
+P2SH_VERSION: 0x53           # p2sh address version
 WIF_VERSION: 0x97            # wif private key version
 DECIMAL_SCALE: 8             # defines the smallest coin unit satoshi
 DUST: 25000000               # minimum txout value in satoshi
