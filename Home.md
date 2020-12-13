@@ -48,8 +48,6 @@ On the other hand, if you are short of gems, feel free to ask some in the gemmer
 Join us for community discussion and technical support at channel gemmer of the Primecoin discord:
 https://discord.gg/Q8Q7edcy6x
 
-### [[Listed Coins]]
-
 ### Tentative Roadmap for Gemmer
 
 * Q4 2020 - 0.2: qr scan, backup private key, v systems support
@@ -68,6 +66,8 @@ A partial list of **unsupported** phones with 64-bit processors but 32-bit Andro
 * 2018 - _Alcatel_ Raven LTE, TCL A1, TCL LX, _LG_ Aristo 2 Plus, K11+, K30, Phoenix 4, Q7+, Rebel 4, Stylo 4, _Moto_ E5, E5 Play, E5 Plus, G6, G6 Play, _Samsung_ A6, A6+, J2, J3 Orbit, J4, J4 Core, J4 SM-J400M, J6, J7 Crown, J7 Prime 2, J7 Star, J8, _Xiaomi_ Redmi 6, Redmi 6a, Redmi S2
 * 2017 - _LG_ Q6, _Moto_ E4, E4 Plus, G5, G5 Plus, G5s Plus, Z2 Play, _Samsung_ A3, J3, J3 Luna Pro, J3 Pro, J7, J7 Nxt SM-J701F, J7 Prime SM-J727T, XCover 4
 * 2016 - _Alcatel_ Pop 4+, _BLU_ R1 HD, _Fairphone_ 2, _Lenovo_ K6, K6 Note, K6 Power, _LG_ K8, X Power, _Moto_ G4, G4 Play, G4 Plus, Z Play, _Samsung_ A3, A5, J3 V, J5, J7 Prime, J710, _Sony_ Xperia E5, _Xiaomi_ Redmi 4a
+
+### [[Listed Coins]]
 
 ### Listing on Gemmer
 
