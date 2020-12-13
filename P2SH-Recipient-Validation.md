@@ -3,6 +3,16 @@ Test: Sending to P2SH address from Gemmer and receiving from another wallet and 
 ```
 Date: 2020-DEC-13
 Reported by: sunnyking
+Coin: bitcoin
+Wallet: Coinomi v1.20.0
+Wallet type: multicoin
+Wallet platform: Android 7.0
+P2SH recipient address status: success (tested with coinomi compatibility address type)
+```
+
+```
+Date: 2020-DEC-13
+Reported by: sunnyking
 Coin: peercoin
 Wallet: Satoshi:0.16.3/Peercoin:0.9.0(v0.9.0.0-1cbefe44d Strider)
 Wallet type: singlecoin
