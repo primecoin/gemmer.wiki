@@ -31,6 +31,16 @@ Import private key status: success
 ```
 
 ```
+Date: 2020-DEC-14
+Reported by: WikiMin3R
+Coin: artbyte
+Wallet: artbyte core (v0.16.1.0)
+Wallet type: singlecoin
+Wallet platform: windows 32-bit
+Import private key status: success
+```
+
+```
 Date: 2020-DEC-10
 Reported by: Irritant
 Coin: peercoin testnet
