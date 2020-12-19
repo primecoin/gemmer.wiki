@@ -1,6 +1,36 @@
 Test reports on Gemmer's key export to other wallets.
 
 ```
+Date: 2020-DEC-18
+Reported by: WikiMin3R
+Coin: novacoin
+Wallet: novacoin core (v0.5.8)
+Wallet type: singlecoin
+Wallet platform: windows
+Import private key status: success
+```
+
+```
+Date: 2020-DEC-18
+Reported by: WikiMin3R
+Coin: digitalcoin
+Wallet: digitalcoin core (v5.0.3)
+Wallet type: singlecoin
+Wallet platform: windows
+Import private key status: success
+```
+
+```
+Date: 2020-DEC-18
+Reported by: WikiMin3R
+Coin: unitus
+Wallet: unitus core (v0.14.2.2)
+Wallet type: singlecoin
+Wallet platform: windows
+Import private key status: success
+```
+
+```
 Date: 2020-DEC-10
 Reported by: Irritant
 Coin: peercoin testnet
