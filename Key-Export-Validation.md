@@ -1,6 +1,26 @@
 Test reports on Gemmer's key export to other wallets.
 
 ```
+Date: 2020-DEC-19
+Reported by: aardvark
+Coin: v systems mainnet
+Wallet: v web wallet
+Wallet type: singlecoin
+Wallet platform: web browser
+Import status: success (0.2.27)
+```
+
+```
+Date: 2020-DEC-19
+Reported by: aardvark
+Coin: v systems mainnet
+Wallet: walk hot wallet
+Wallet type: singlecoin
+Wallet platform: android
+Import status: success (0.2.27)
+```
+
+```
 Date: 2020-DEC-18
 Reported by: WikiMin3R
 Coin: novacoin
