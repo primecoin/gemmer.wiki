@@ -19,6 +19,15 @@ Wallet type: singlecoin
 Wallet platform: android
 Import status: success (0.2.27)
 ```
+```
+Date: 2020-DEC-19
+Reported by: aardvark
+Coin: v systems testnet
+Wallet: walk hot wallet
+Wallet type: singlecoin
+Wallet platform: android
+Import status: success (0.2.27)
+```
 
 ```
 Date: 2020-DEC-18
