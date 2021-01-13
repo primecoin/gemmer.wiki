@@ -1,4 +1,4 @@
-Visit the following links:
+User manuals for Gemmer 0.3.2:
 
 [English version](https://github.com/halotcc/Gemmer-Manual/blob/master/Gemmer%20(Android)%20Instruction.pdf)
 
