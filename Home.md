@@ -48,6 +48,8 @@ On the other hand, if you are short of gems, feel free to ask some in the gemmer
 Join us for community discussion and technical support at channel gemmer of the Primecoin discord:
 https://discord.gg/Q8Q7edcy6x
 
+### [[Gemmer User Manual]]
+
 ### Tentative Roadmap for Gemmer
 
 * Q4 2020 - 0.2: qr scan, backup private key, v systems support
