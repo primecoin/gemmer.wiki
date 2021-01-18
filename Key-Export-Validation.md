@@ -1,4 +1,13 @@
 Test reports on Gemmer's key export to other wallets.
+```
+Date: 2021-Jan-17
+Reported by: WikiMin3R
+Coin: InfiniLooP mainnet
+Wallet: InfiniLooP Qt wallet (Linux)
+Wallet type: singlecoin
+Wallet platform: web browser
+Import status: success
+```
 
 ```
 Date: 2020-DEC-19
