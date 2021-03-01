@@ -53,10 +53,12 @@ https://discord.gg/Q8Q7edcy6x
 ### Tentative Roadmap for Gemmer
 
 * Q4 2020 - 0.2: qr scan, backup private key, v systems support
-* Q1 2021 - 0.3: backup mnemonic
-* Q2 2021 - 0.4: sweep private key
-* Q3 2021 - 0.5: multiple address support up to 5 addresses per coin
-* Q4 2021 - 0.6: high security cold wallet with up to 5 cold addresses per coin
+* Q1 2021 - 0.3: v systems token support
+* Q2 2021 - 0.4: basic chat
+* Q3 2021 - 0.5: backup mnemonic
+* Q4 2021 - 0.6: sweep private key
+* Q1 2022 - 0.7: multiple address support up to 5 addresses per coin
+* Q2 2022 - 0.8: high security cold wallet with up to 5 cold addresses per coin
 
 ### Supported Android Phones
 
