@@ -6,7 +6,7 @@ Coin: WayaWolfCoin mainnet
 Wallet: WayaWolfCoin Qt wallet
 Wallet type: singlecoin
 Wallet platform: linux
-Import status: success
+Import status: success (0.3.12)
 ```
 
 ```
