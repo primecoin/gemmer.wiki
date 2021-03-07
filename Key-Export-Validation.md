@@ -1,4 +1,15 @@
 Test reports on Gemmer's key export to other wallets.
+
+```
+Date: 2021-Mar-8
+Reported by: MadCatMining
+Coin: WayaWolfCoin mainnet
+Wallet: WayaWolfCoin daemon wallet
+Wallet type: singlecoin
+Wallet platform: linux
+Import status: success
+```
+
 ```
 Date: 2021-Mar-7
 Reported by: aardvark3
