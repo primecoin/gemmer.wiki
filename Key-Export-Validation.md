@@ -10,6 +10,16 @@ Import status: success (0.3.12)
 ```
 
 ```
+Date: 2021-Mar-7
+Reported by: aardvark3
+Coin: WayaWolfCoin mainnet
+Wallet: WayaWolfCoin Qt wallet
+Wallet type: singlecoin
+Wallet platform: linux
+Import status: fail (0.3.11)
+```
+
+```
 Date: 2021-Jan-17
 Reported by: WikiMin3R
 Coin: InfiniLooP mainnet
