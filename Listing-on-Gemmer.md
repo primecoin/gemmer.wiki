@@ -32,7 +32,7 @@ ADDRESS_DEV_FEE: ["A..."]    # dev fee addresses (primecoin address only)
 DISCORD_INVITATION: "..."    # permanent invitation by coin community leader
 ```
 
-### Listed/Supported Coins
+### Listed/Supported Coins and Tokens
 
 ```
 BRAND               SUPPORT SINCE       NETWORK NAME
@@ -54,4 +54,8 @@ auroracoin          01 Dec 2020         Auroracoin
 denarius            02 Dec 2020         Denarius
 v systems           09 Dec 2020         V Systems 
 artbyte             12 Dec 2020         Artbyte
+infiniloop          16 Jan 2021         InfiniLooP
+vgan                01 Mar 2021         Vgan Token / V Systems
+wayawolfcoin        05 Mar 2021         Wayawolfcoin
+
 ```
