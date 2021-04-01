@@ -58,5 +58,6 @@ infiniloop          16 Jan 2021         InfiniLooP
 vgan                01 Mar 2021         Vgan Token / V Systems
 wayawolfcoin        05 Mar 2021         Wayawolfcoin
 diminutivecoin      17 Mar 2021         Diminutivecoin
+blockdesk           31 Mar 2021         BlockDesk Token / V Systems
 
 ```
