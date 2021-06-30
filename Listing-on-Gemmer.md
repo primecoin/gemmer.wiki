@@ -59,5 +59,6 @@ vgan                01 Mar 2021         Vgan Token / V Systems
 wayawolfcoin        05 Mar 2021         Wayawolfcoin
 diminutivecoin      17 Mar 2021         Diminutivecoin
 blockdesk           31 Mar 2021         BlockDesk Token / V Systems
+globalboost-y       02 Jul 2021         GlobalBoost-Y
 
 ```
