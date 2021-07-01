@@ -1,6 +1,16 @@
 Test reports on Gemmer's key export to other wallets.
 
 ```
+Date: 2021-Jun-30
+Reported by: WikiMin3R
+Coin: GlobalBoost-Y mainnet
+Wallet: GlobalBoost-Y Qt wallet
+Wallet type: singlecoin
+Wallet platform: windows
+Import status: success
+```
+
+```
 Date: 2021-Mar-25
 Reported by: MadCatMining
 Coin: DiminutiveCoin mainnet
