@@ -54,11 +54,12 @@ https://discord.gg/Q8Q7edcy6x
 
 * Q4 2020 - 0.2: qr scan, backup private key, v systems support
 * Q1 2021 - 0.3: v systems token support
-* Q2 2021 - 0.4: basic chat
-* Q3 2021 - 0.5: backup mnemonic
-* Q4 2021 - 0.6: sweep private key
-* Q1 2022 - 0.7: multiple address support up to 5 addresses per coin
-* Q2 2022 - 0.8: high security cold wallet with up to 5 cold addresses per coin
+* Q2 2021 - 0.3: basic chat
+* Q3 2021 - 0.3: basic embedded wallet
+* Q4 2021 - 0.4: backup mnemonic
+* Q1 2022 - 0.5: sweep private key
+* Q2 2022 - 0.6: multiple address support up to 5 addresses per coin
+* Q3 2022 - 0.7: high security cold wallet with up to 5 cold addresses per coin
 
 ### Supported Android Phones
 
