@@ -54,7 +54,7 @@ https://discord.gg/Q8Q7edcy6x
 
 * Q4 2020 - 0.2: qr scan, backup private key, v systems support
 * Q1 2021 - 0.3: v systems token support
-* Q2 2021 - 0.3: basic chat
+* Q2 2021 - 0.3: experimental chat
 * Q3 2021 - 0.3: basic embedded wallet
 * Q4 2021 - 0.4: backup mnemonic
 * Q1 2022 - 0.5: sweep private key
