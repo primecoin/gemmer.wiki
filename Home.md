@@ -11,7 +11,7 @@ Alternatively, type the coin's name in lower case into the amount input box.
 
 **How to back up private key?**
 
-Starting 0.2.18 private keys can now be exported. To access this functionality, double tap on address QRcode to enter the full screen QRcode view. _**Double tap**_ on the key button to enter private key export view. Then take a picture of the screen with another (preferably cold) smartphone or camera.
+Starting 0.2.18 private keys can now be exported. To access this functionality, double tap on address QRcode to enter the full screen QRcode view. _**Double tap**_ on the key button to enter private key export view. Then take a picture of the screen with another (preferably cold) smartphone or camera. Please keep in mind that using the same phone to take screenshot of the private key reduces the security of the private key because Android allows other apps to access the screenshot image.
 
 We strongly recommend Gemmer users to practice key backup as soon as the address is in active use. Each active address needs to be backed up independently.
 
