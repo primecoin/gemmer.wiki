@@ -69,6 +69,7 @@ https://discord.gg/Q8Q7edcy6x
 * Some phones have 64-bit hardware but for various reasons were shipped with 32-bit Android OS by manufactures. These phones are not truly 64-bit and are thus NOT supported.
 
 A partial list of **unsupported** phones with 64-bit processors but 32-bit Android OS:
+* 2020 - _Xiaomi_ Redmi 9a (4GB RAM and below)
 * 2019 - _BLU_ View 1, _Huawei_ Y5, _LG_ K20, _Moto_ E6, G7 Play, _Samsung_ A10, A10e, _Xiaomi_ Redmi 7a, Redmi 8a
 * 2018 - _Alcatel_ Raven LTE, TCL A1, TCL LX, _LG_ Aristo 2 Plus, K11+, K30, Phoenix 4, Q7+, Rebel 4, Stylo 4, _Moto_ E5, E5 Play, E5 Plus, G6, G6 Play, _Samsung_ A6, A6+, J2, J3 Orbit, J4, J4 Core, J4 SM-J400M, J6, J7 Crown, J7 Prime 2, J7 Star, J8, _Xiaomi_ Redmi 6, Redmi 6a, Redmi S2
 * 2017 - _LG_ Q6, _Moto_ E4, E4 Plus, G5, G5 Plus, G5s Plus, Z2 Play, _Samsung_ A3, J3, J3 Luna Pro, J3 Pro, J7, J7 Nxt SM-J701F, J7 Prime SM-J727T, XCover 4
