@@ -1,6 +1,16 @@
 Test reports on Gemmer's key export to other wallets.
 
 ```
+Date: 2022-May-9
+Reported by: FCKers Club
+Coin: FCKbanksCoin mainnet
+Wallet: FCKbanksCoin Qt wallet
+Wallet type: singlecoin
+Wallet platform: windows
+Import status: success
+```
+
+```
 Date: 2021-Jun-30
 Reported by: WikiMin3R
 Coin: GlobalBoost-Y mainnet
