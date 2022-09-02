@@ -1,6 +1,16 @@
 Test reports on Gemmer's key export to other wallets.
 
 ```
+Date: 2022-Sep-2
+Reported by: WikiMin3R
+Coin: Zetacoin (2022 Upgrade) mainnet
+Wallet: Zetacoin (2022 Upgrade) Qt wallet
+Wallet type: singlecoin
+Wallet platform: linux mint
+Import status: success
+```
+
+```
 Date: 2022-May-9
 Reported by: FCKers Club
 Coin: FCKbanksCoin mainnet
