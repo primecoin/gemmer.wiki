@@ -230,6 +230,7 @@ Import status: success [able to importprivkey - address shows in directory]
 ```
 
 ```
+Note: This listing is defunct and was replaced with Zetacoin 2022 Upgrade [see update on Sep 2, 2022]
 Date: 2020-DEC-04
 Reported by: CryptoStan
 Coin: zetacoin
