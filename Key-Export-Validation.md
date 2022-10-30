@@ -1,6 +1,16 @@
 Test reports on Gemmer's key export to other wallets.
 
 ```
+Date: 2022-Oct-30
+Reported by: WikiMin3R
+Coin: Artbyte (2022 Upgrade) mainnet
+Wallet: Artbyte (2022 Upgrade) Qt wallet
+Wallet type: singlecoin
+Wallet platform: windows 64-bit
+Import status: success
+```
+
+```
 Date: 2022-Sep-2
 Reported by: WikiMin3R
 Coin: Zetacoin (2022 Upgrade) mainnet
@@ -140,6 +150,7 @@ Import private key status: success
 ```
 
 ```
+Note: This listing is defunct and was replaced with Artbyte 2022 Upgrade [see update on Oct 30, 2022]
 Date: 2020-DEC-14
 Reported by: WikiMin3R
 Coin: artbyte
