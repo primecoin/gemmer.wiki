@@ -62,5 +62,5 @@ blockdesk           31 Mar 2021         BlockDesk Token / V Systems
 globalboost-y       02 Jul 2021         GlobalBoost-Y
 valorycoin          14 Sep 2021         Valory Go / V Systems
 fckbankscoin        04 May 2022         Fckbankscoin
-
+feathercoin         27 Mar 2023         Feathercoin
 ```
