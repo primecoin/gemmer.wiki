@@ -1,6 +1,16 @@
 Test: Sending to P2SH address from Gemmer and receiving from another wallet and then spend from the said wallet.
 
 ```
+Date: 2023-APR-06
+Reported by: sunnyking
+Coin: artbyte
+Wallet: N/A
+Wallet type: N/A
+Wallet platform: N/A
+P2SH recipient address status: disabled in Gemmer 0.4.19+ per coin team request
+```
+
+```
 Date: 2020-DEC-13
 Reported by: aardvark
 Coin: primecoin mainnet
