@@ -1,6 +1,16 @@
 Test: Sending to P2SH address from Gemmer and receiving from another wallet and then spend from the said wallet.
 
 ```
+Date: 2023-APR-11
+Reported by: wellenreiter
+Coin: feathercoin
+Wallet: feathercoin qt
+Wallet type: singlecoin
+Wallet platform: Linux
+P2SH recipient address status: success
+```
+
+```
 Date: 2023-APR-06
 Reported by: sunnyking
 Coin: artbyte
