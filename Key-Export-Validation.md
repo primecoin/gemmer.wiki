@@ -1,6 +1,26 @@
 Test reports on Gemmer's key export to other wallets.
 
 ```
+Date: 2023-Apr-08
+Reported by: Wellenreiter
+Coin: Feathercoin mainnet
+Wallet: Feathercoin Qt wallet
+Wallet type: singlecoin
+Wallet platform: Linux
+Import status: success
+```
+
+```
+Date: 2023-Apr-08
+Reported by: Wellenreiter
+Coin: Feathercoin mainnet
+Wallet:Electrum Qt wallet
+Wallet type: singlecoin
+Wallet platform: Linux
+Import status: success
+```
+
+```
 Date: 2022-Oct-30
 Reported by: WikiMin3R
 Coin: Artbyte (2022 Upgrade) mainnet
