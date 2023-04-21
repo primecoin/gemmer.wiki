@@ -57,20 +57,16 @@ https://discord.gg/Q8Q7edcy6x
 * Q2 2021 - 0.3: experimental chat
 * Q3 2021 - 0.4: basic embedded wallet
 * Q4 2021 - 0.4: ui refresh
-* Q1 2022 - 0.5: basic embedded chat
-* Q2 2022 - 0.6: backup mnemonic
-* Q3 2022 - 0.7: sweep private key
-* Q4 2022 - 0.8: multiple address support up to 5 addresses per coin
-* Q1 2023 - 0.9: high security cold wallet with up to 5 cold addresses per coin
+* Q2 2022 - 0.4: 32-bit Android support
 
 ### Supported Android Phones
 
 * 64-bit Android phones are supported.
-* 32-bit Android are supported since 0.4.9.
-* Huawei HarmonyOS phones are reportedly compatible with Android apps, thus currently supported.
-* Some phones have 64-bit hardware but for various reasons were shipped with 32-bit Android OS by manufactures. These phones are not truly 64-bit but 32-bit.
+* 32-bit Android phones are supported since 0.4.9, as some manufactures still ship phones with 32-bit Android on lower RAM models even though all recent hardware is 64-bit.
+* Huawei HarmonyOS phones is currently supported as it's reportedly compatible with Android.
+* Square screen is not yet supported
 
-A partial list of phones with 64-bit processors but 32-bit Android OS:
+A partial list of phones with 64-bit hardware but 32-bit Android OS:
 * 2020 - _Xiaomi_ Redmi 9a (4GB RAM and below)
 * 2019 - _BLU_ View 1, _Huawei_ Y5, _LG_ K20, _Moto_ E6, G7 Play, _Samsung_ A10, A10e, _Xiaomi_ Redmi 7a, Redmi 8a
 * 2018 - _Alcatel_ Raven LTE, TCL A1, TCL LX, _LG_ Aristo 2 Plus, K11+, K30, Phoenix 4, Q7+, Rebel 4, Stylo 4, _Moto_ E5, E5 Play, E5 Plus, G6, G6 Play, _Samsung_ A6, A6+, J2, J3 Orbit, J4, J4 Core, J4 SM-J400M, J6, J7 Crown, J7 Prime 2, J7 Star, J8, _Xiaomi_ Redmi 6, Redmi 6a, Redmi S2
