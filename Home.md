@@ -61,10 +61,11 @@ https://discord.gg/Q8Q7edcy6x
 
 ### Supported Android Phones
 
+* Android support from 5.0 Lollipop (2014) and up.
 * 64-bit Android phones are supported.
 * 32-bit Android phones are supported since 0.4.9, as some manufactures still ship phones with 32-bit Android on lower RAM models even though all recent hardware is 64-bit.
-* Huawei HarmonyOS phones is currently supported as it's reportedly compatible with Android.
-* Square screen is not yet supported
+* Huawei HarmonyOS phones are currently supported as it's reportedly compatible with Android.
+* Square screens are not yet supported.
 
 A partial list of phones with 64-bit hardware but 32-bit Android OS:
 * 2020 - _Xiaomi_ Redmi 9a (4GB RAM and below)
