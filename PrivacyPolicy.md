@@ -1,4 +1,4 @@
-Gemmer does NOT collect or transmit user information. User data is managed securely within app only. Please note user data is deleted when app is uninstalled so backup is strongly recommended. We have no means of recovering user data as Gemmer does NOT transmit user data to servers for backup and recovery purposes.
+Gemmer does NOT collect or transmit user information. User data is managed securely within app only. Please note user data is deleted when app is uninstalled so user is strongly recommended to perform and manage his or her own backups. We have no means of recovering user data as Gemmer does NOT transmit user data to servers for backup and recovery purposes.
 
 Requested permissions:
 
